@@ -1,0 +1,10 @@
+Variable,Rol,Tipo,Faltantes (%),Valores distintos
+Cement,Predictor,Numérica,0.0,278
+Blast Furnace Slag,Predictor,Numérica,0.0,185
+Fly Ash,Predictor,Numérica,0.0,156
+Water,Predictor,Numérica,0.0,195
+Superplasticizer,Predictor,Numérica,0.0,111
+Coarse Aggregate,Predictor,Numérica,0.0,284
+Fine Aggregate,Predictor,Numérica,0.0,302
+Age,Predictor,Numérica,0.0,14
+Concrete compressive strength,Respuesta,Numérica,0.0,845

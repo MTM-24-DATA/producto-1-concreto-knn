@@ -28,3 +28,13 @@ El k-NN redujo el RMSE un 42,6 % frente al modelo trivial.
 - Se reutilizaron los 1 005 registros sin duplicados del Producto 1. SVR con kernel RBF obtuvo un RMSE de prueba de 6,133 MPa, frente a 11,233 MPa de Ridge.
 - Cinco componentes principales explicaron 87,44 % de la varianza. k-means con siete grupos mostró una silueta de 0,297 y un ARI medio de 0,931.
 - Consulta el [cuaderno ejecutado](notebooks/S03_Avance_no_lineal_no_supervisado.ipynb), el [informe en Word](informes/S03_Interpretaciones.docx) y las [figuras y tablas](resultados/semana3/). El cuaderno carga el CSV público de UCI directamente y genera la carpeta de resultados al ejecutarlo.
+
+## Producto 2
+
+- Se compararon siete modelos de regresión sobre los 1 005 registros de concreto usados en S01 y S03. El protocolo utiliza cinco pliegues externos y tres internos, semilla 42 y 252 observaciones reservadas para prueba.
+- Gradient boosting (HistGB) obtuvo el menor RMSE medio de validación cruzada, 5,256 ± 0,464 MPa, y un RMSE de prueba de 5,166 MPa. Random forest obtuvo 6,100 ± 0,282 MPa en validación.
+- Consulta el [cuaderno ejecutado](notebooks/Producto2_Estudio_comparativo.ipynb), el [informe](informes/Producto2_Informe.docx) y las [tablas y figuras](resultados/producto2/).
+
+### Reproducir el Producto 2
+
+Abre el cuaderno desde el repositorio con Jupyter, o súbelo a Colab y carga [concreto.csv](datos/concreto.csv) cuando la celda 0.2 lo solicite. Ejecuta todas las celdas. El entorno de referencia usó Python 3.12, scikit-learn 1.8.0, NumPy 2.3.5, pandas 2.2.3, SciPy 1.17.0 y Matplotlib 3.10.8. Las seis figuras se guardan en cinco PNG y los resultados numéricos en CSV.

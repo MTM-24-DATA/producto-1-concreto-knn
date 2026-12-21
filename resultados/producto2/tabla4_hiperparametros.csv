@@ -1,0 +1,8 @@
+Modelo,Hiperparámetros
+Gradient boosting (HistGB),"l2_regularization=0.0017074, learning_rate=0.208801, max_leaf_nodes=43, min_samples_leaf=44"
+Random forest,"max_features=0.513324, min_samples_leaf=4"
+SVR (RBF),"C=100, epsilon=0.5, gamma=0.1"
+Árbol podado,"ccp_alpha=0.0145282, max_depth=7, min_samples_leaf=2"
+k-NN,"n_neighbors=5, weights=distance"
+Ridge,alpha=0.001
+Media (S01),strategy=mean
